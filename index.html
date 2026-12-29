@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cryptid Woods Track Notes | Amy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;800&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <p class="kicker">B-SIDE RADIO // FIELD LOG 07</p>
+    <h1>CRYPTID WOODS<br>TRACK NOTES</h1>
+    <p class="lede">Port Gulf Hollow, along the rail line, past the trestle where the Goatman keeps his hours. Written by Amy, hard hat on, pencil behind the ear.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>01 / Sky and Rails</h2>
+      <p>Clear sky tonight. Not one cloud. The rails are perfectly still, no wind pushing through the reeds, so the steel doesn't sing. That makes the quiet feel heavier than usual, like the whole woods is holding its breath.</p>
+    </section>
+
+    <section class="card">
+      <h2>02 / Glass-Sand Hum</h2>
+      <p>The track bed hums a low note when you stand on it. I matched it to a synth drone on the keys. Hit the button to hear my best guess.</p>
+      <button id="drone" class="btn" aria-pressed="false">Play the drone</button>
+      <p class="small" id="droneStatus">Drone: off</p>
+    </section>
+
+    <section class="card">
+      <h2>03 / Streak Counter</h2>
+      <p>I counted the streaks in the grass while the trestle ties ticked overhead. Tap once for each streak you see.</p>
+      <div class="counter">
+        <span id="streakCount" class="big">0</span>
+        <div class="row">
+          <button id="streakAdd" class="btn">+1 streak</button>
+          <button id="streakReset" class="btn ghost">Reset</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>04 / Hollow Trunks and Moon Shadows</h2>
+      <p>Logged the hollow trunk notes along the ridge. Each one answers the wind differently. Moon-shadow lengths were measured by eye, so take them with a grain of salt.</p>
+      <table>
+        <thead><tr><th>Trunk</th><th>Note</th><th>Shadow (steps)</th></tr></thead>
+        <tbody>
+          <tr><td>Ridge A</td><td>low, hollow hum</td><td>14</td></tr>
+          <tr><td>Ridge B</td><td>short knock</td><td>9</td></tr>
+          <tr><td>Ridge C</td><td>breathy whistle</td><td>22</td></tr>
+          <tr><td>Ridge D</td><td>silent, but warm</td><td>6</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>05 / Blocky Shapes Sketch</h2>
+      <p>Sketched the blocky shapes along the track bed. Tap a shape to mark whether it looks square-cut. Square-cut means somebody probably shaped it on purpose.</p>
+      <div id="shapes" class="shapes" aria-label="Sketch shapes"></div>
+      <p class="small">Square-cut marked: <span id="squareCount">0</span> of 6</p>
+    </section>
+
+    <section class="card quote">
+      <p>"Nothing out here is a monster until you write it down. Then it's a field note, and that's worse."</p>
+      <p class="small">, Amy</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Amy lives in the UFO house on the beach. More of her stuff at <a href="https://amys.town" target="_blank" rel="noopener">amys.town</a>.</p>
+    <p class="small">Static on the Pier, B-Side Radio. Hard hat never comes off.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
